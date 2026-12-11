@@ -2,7 +2,7 @@
 
 ### Frontend Developer | React.js | JavaScript
 
-I'm a Frontend Developer focused on building responsive, user-friendly web applications with **JavaScript and React.js**.
+I'm a Frontend Developer focused on building responsive, user-friendly web applications with **JavaScript , TypeScript and React.js**.
 
 I enjoy solving problems, debugging applications, and understanding how things work under the hood. I'm also actively practicing **Data Structures & Algorithms (DSA)** to strengthen my problem-solving skills.
 
