@@ -8,16 +8,16 @@ I enjoy solving problems, debugging applications, and understanding how things w
 
 ### 🛠️ Tech Stack
 
-* **Frontend:** HTML5, CSS3, JavaScript, React.js, Redux Toolkit, Tailwind CSS, React Router
+* **Frontend:** HTML5, CSS3, JavaScript, typescript , React.js, Redux Toolkit, Tailwind CSS, React Router
 * **Backend & Services:** REST APIs, Firebase
 * **Tools:** Git, GitHub
-* **Currently Learning:** TypeScript, Next.js
+* **Currently Learning:** Next.js
 
 ### 🚀 Projects
 
 * **MovieHub** — React-based movie platform using TMDB API, Redux Toolkit and Firebase
 * **Yummy** — React-based food ordering application with dynamic restaurant and menu data
-* **Foodee** — Food ordering web application with API integration
+
 
 ### 🎯 Currently
 
